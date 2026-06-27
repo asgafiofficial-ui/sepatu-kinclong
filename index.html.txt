@@ -1,0 +1,139 @@
+```html
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sepatu Kinclong</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <h2>Sepatu Kinclong</h2>
+
+    <ul>
+      <li><a href="#layanan">Layanan</a></li>
+      <li><a href="#keunggulan">Keunggulan</a></li>
+      <li><a href="#testimoni">Testimoni</a></li>
+      <li><a href="#kontak">Kontak</a></li>
+    </ul>
+
+    <a href="https://wa.me/6281234567890" class="btn">
+      Pesan Sekarang
+    </a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container hero-content">
+    <div>
+      <h1>Sepatu Bersih, Wangi, dan Kinclong Seperti Baru</h1>
+
+      <p>
+        Layanan cuci, semir, jahit, dan penitipan sepatu profesional
+        untuk menjaga sepatu kesayangan Anda.
+      </p>
+
+      <a href="https://wa.me/6281234567890" class="btn">
+        Chat WhatsApp
+      </a>
+    </div>
+
+    <img src="hero.jpg" alt="Sepatu Kinclong">
+  </div>
+</section>
+
+<section id="layanan" class="section">
+  <div class="container">
+    <h2>Layanan Kami</h2>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Cuci Sepatu</h3>
+        <p>Membersihkan sepatu hingga kembali bersih dan wangi.</p>
+      </div>
+
+      <div class="card">
+        <h3>Semir Sepatu</h3>
+        <p>Mengembalikan kilau dan warna sepatu.</p>
+      </div>
+
+      <div class="card">
+        <h3>Jahit Sepatu</h3>
+        <p>Memperbaiki kerusakan sepatu dengan rapi.</p>
+      </div>
+
+      <div class="card">
+        <h3>Penitipan Sepatu</h3>
+        <p>Penyimpanan sepatu yang aman dan terawat.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="keunggulan" class="section bg">
+  <div class="container">
+    <h2>Mengapa Memilih Kami?</h2>
+
+    <div class="cards">
+      <div class="card">Proses Cepat</div>
+      <div class="card">Harga Terjangkau</div>
+      <div class="card">Tenaga Berpengalaman</div>
+      <div class="card">Pelayanan Ramah</div>
+    </div>
+  </div>
+</section>
+
+<section id="testimoni" class="section">
+  <div class="container">
+    <h2>Testimoni Pelanggan</h2>
+
+    <div class="cards">
+      <div class="card">
+        ⭐⭐⭐⭐⭐
+        <p>"Sepatu saya kembali seperti baru."</p>
+      </div>
+
+      <div class="card">
+        ⭐⭐⭐⭐⭐
+        <p>"Pelayanan cepat dan hasilnya memuaskan."</p>
+      </div>
+
+      <div class="card">
+        ⭐⭐⭐⭐⭐
+        <p>"Harga murah dan hasil sangat bersih."</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="container">
+    <h2>Yuk, Rawat Sepatu Kesayanganmu Sekarang!</h2>
+
+    <a href="https://wa.me/6281234567890" class="btn">
+      Pesan via WhatsApp
+    </a>
+  </div>
+</section>
+
+<footer id="kontak">
+  <div class="container">
+    <h3>Sepatu Kinclong</h3>
+    <p>WhatsApp: 0812-3456-7890</p>
+    <p>Jam Operasional: 08.00 - 20.00 WIB</p>
+    <p>© 2026 Sepatu Kinclong</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+```
